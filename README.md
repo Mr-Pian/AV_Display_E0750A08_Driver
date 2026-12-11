@@ -12,4 +12,6 @@
 ## 屏幕正面图片
 ![图片被删除了](Documents/Figures/Demo.png)
 
+<p align="center">图片来自网络 侵权联系删除</p>
+
 # 本仓库已经被作者永久锁定
