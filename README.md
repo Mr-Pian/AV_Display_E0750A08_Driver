@@ -10,7 +10,9 @@
 - 由于屏幕已经退货, 不再对其进行更深的驱动开发
 
 ## 屏幕正面图片
-![图片被删除了](Documents/Figures/Demo.png)
+<div align="center">
+<img src="Documents/Figures/Demo.png" alt="Demo" width="80%">
+</div>
 
 <p align="center">图片来自网络 侵权联系删除</p>
 
