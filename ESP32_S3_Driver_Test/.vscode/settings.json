@@ -1,0 +1,12 @@
+{
+    "idf.currentSetup": "/opt/esp-idf",
+    "idf.flashType": "UART",
+    "idf.buildPath": "build",
+    "clangd.path": "/home/mambo/.espressif/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/clangd",
+    "clangd.arguments": [
+      "--background-index",
+      "--query-driver=**",
+      "--compile-commands-dir=/home/mambo/Project/Eink_E0750A08_Driver/ESP32_S3_Driver_Test/build"
+    ],
+    "idf.port": "/dev/ttyACM0"
+}

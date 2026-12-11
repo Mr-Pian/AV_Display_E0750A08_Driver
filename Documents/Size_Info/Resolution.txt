@@ -1,0 +1,5 @@
+32 Pixel width: around 6.46mm
+single Pixel width: 0.2019mm
+Idel 800 x 480: 0.204mm
+
+The panel is highly likely 800 x 480
